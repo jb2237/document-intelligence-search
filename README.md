@@ -66,7 +66,7 @@ app.py                  Streamlit UI (tabs, sidebar, keyboard shortcuts)
 > Requires Python 3.9+.
 
 ```bash
-git clone https://github.com/Abdelrahman-Atef-Elsayed/document-section-finder.git
+git clone https://github.com/jb2237/document-intelligence-search.git
 cd document-section-finder
 
 python -m venv .venv
